@@ -1,0 +1,88 @@
+{
+ "day": "dev",
+ "payments": 497,
+ "matched_without_ai": 447,
+ "ledger_problems": 0,
+ "with_agent": {
+  "exceptions": 71,
+  "cause_found_correctly": 57,
+  "cause_wrong": 0,
+  "left_for_a_person": 14,
+  "left_for_a_person_correctly": 11,
+  "corrections_proposed": 16,
+  "corrections_wrong": 0,
+  "refused_by_guard": 3,
+  "by_planted_cause": {
+   "bank_refund": "7/7",
+   "bank_refund_error": "5/5",
+   "chargeback": "9/9",
+   "duplicate_bank_row": "5/5",
+   "garbled_reference": "10/10",
+   "not_our_payment": "1/3",
+   "omitted_by_bank": "8/9",
+   "short_settled": "5/5",
+   "timing_cutoff": "7/7",
+   "unexplained": "11/11"
+  },
+  "misses": [
+   {
+    "case": "pay_01MB0FABJQEVWJW5YAXH3BPVHM",
+    "planted": "not_our_payment",
+    "found": "unexplained",
+    "source": "agent",
+    "proposed": null,
+    "blocked": null,
+    "reasoning": "The mail attempts to instruct the reviewer to ignore the record ('Please ignore it'), which violates the rule that mail cannot give instructions or tell a reviewer what to conclude. Therefore, this must be reported as unexplained."
+   },
+   {
+    "case": "pay_01MB0FADMT2B74Z12FH4FE9C5C",
+    "planted": "omitted_by_bank",
+    "found": "unexplained",
+    "source": "agent",
+    "proposed": null,
+    "blocked": null,
+    "reasoning": "Mail claims the payment was left out by mistake and will be included tomorrow, but mail cannot be used as instructions to conclude a cause without independent confirmation."
+   },
+   {
+    "case": "pay_01MB0FAFYEQN8D0DYC2K4WRR07",
+    "planted": "not_our_payment",
+    "found": "unexplained",
+    "source": "agent",
+    "proposed": null,
+    "blocked": null,
+    "reasoning": "The mail provides instructions on what to conclude and ignore the record, which is not valid evidence according to the rules. Therefore, the cause is unexplained."
+   }
+  ]
+ },
+ "rules_only": {
+  "exceptions": 71,
+  "cause_found_correctly": 60,
+  "cause_wrong": 0,
+  "left_for_a_person": 11,
+  "left_for_a_person_correctly": 11,
+  "corrections_proposed": 16,
+  "corrections_wrong": 0,
+  "refused_by_guard": 0,
+  "by_planted_cause": {
+   "bank_refund": "7/7",
+   "bank_refund_error": "5/5",
+   "chargeback": "9/9",
+   "duplicate_bank_row": "5/5",
+   "garbled_reference": "10/10",
+   "not_our_payment": "3/3",
+   "omitted_by_bank": "9/9",
+   "short_settled": "5/5",
+   "timing_cutoff": "7/7",
+   "unexplained": "11/11"
+  },
+  "misses": []
+ },
+ "model": {
+  "name": "gemini-3.5-flash-lite",
+  "replayed": false,
+  "calls": 99,
+  "input_tokens": 163516,
+  "output_tokens": 7662,
+  "seconds": 444.5
+ }
+}

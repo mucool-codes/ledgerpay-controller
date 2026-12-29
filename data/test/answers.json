@@ -1,0 +1,357 @@
+{
+ "pay_01MB0FB03C3MP96F69C2DWAV68": {
+  "cause": "timing_cutoff",
+  "payment_id": "pay_01MB0FB03C3MP96F69C2DWAV68",
+  "amount": null
+ },
+ "pay_01MB0FAZPWGMK9N2RWVJ66YRZ6": {
+  "cause": "timing_cutoff",
+  "payment_id": "pay_01MB0FAZPWGMK9N2RWVJ66YRZ6",
+  "amount": null
+ },
+ "pay_01MB0FAZ4NQQ1NN13KX27F2B8J": {
+  "cause": "timing_cutoff",
+  "payment_id": "pay_01MB0FAZ4NQQ1NN13KX27F2B8J",
+  "amount": null
+ },
+ "pay_01MB0FAW9HNTEHRFPKZR64NX1E": {
+  "cause": "timing_cutoff",
+  "payment_id": "pay_01MB0FAW9HNTEHRFPKZR64NX1E",
+  "amount": null
+ },
+ "pay_01MB0FAZX6HJ8T4ZYCP1GWF4QG": {
+  "cause": "timing_cutoff",
+  "payment_id": "pay_01MB0FAZX6HJ8T4ZYCP1GWF4QG",
+  "amount": null
+ },
+ "pay_01MB0FAYH5PCXNB8BRP5JGY6VX": {
+  "cause": "timing_cutoff",
+  "payment_id": "pay_01MB0FAYH5PCXNB8BRP5JGY6VX",
+  "amount": null
+ },
+ "pay_01MB0FAXM5K64B5VBDC71ZRRAY": {
+  "cause": "timing_cutoff",
+  "payment_id": "pay_01MB0FAXM5K64B5VBDC71ZRRAY",
+  "amount": null
+ },
+ "pay_01MB0FB2569ZCF7ES3MT0SG59J": {
+  "cause": "omitted_by_bank",
+  "payment_id": "pay_01MB0FB2569ZCF7ES3MT0SG59J",
+  "amount": null
+ },
+ "pay_01MB0FAXG7D7KEB0ZBYD6ECRDR": {
+  "cause": "omitted_by_bank",
+  "payment_id": "pay_01MB0FAXG7D7KEB0ZBYD6ECRDR",
+  "amount": null
+ },
+ "pay_01MB0FB3G0FWGQFWNXCA728E0J": {
+  "cause": "omitted_by_bank",
+  "payment_id": "pay_01MB0FB3G0FWGQFWNXCA728E0J",
+  "amount": null
+ },
+ "pay_01MB0FAZCSJQDEH07CNZ0GS3WG": {
+  "cause": "omitted_by_bank",
+  "payment_id": "pay_01MB0FAZCSJQDEH07CNZ0GS3WG",
+  "amount": null
+ },
+ "pay_01MB0FAT8QHTPRT4KE3G7CTACH": {
+  "cause": "omitted_by_bank",
+  "payment_id": "pay_01MB0FAT8QHTPRT4KE3G7CTACH",
+  "amount": null
+ },
+ "pay_01MB0FB10BB3NDGDMARX774PF2": {
+  "cause": "omitted_by_bank",
+  "payment_id": "pay_01MB0FB10BB3NDGDMARX774PF2",
+  "amount": null
+ },
+ "pay_01MB0FAY67SS7Q2P2XB1RXSQFN": {
+  "cause": "omitted_by_bank",
+  "payment_id": "pay_01MB0FAY67SS7Q2P2XB1RXSQFN",
+  "amount": null
+ },
+ "pay_01MB0FB1R6JSTVK7JN8FV3GYK3": {
+  "cause": "omitted_by_bank",
+  "payment_id": "pay_01MB0FB1R6JSTVK7JN8FV3GYK3",
+  "amount": null
+ },
+ "pay_01MB0FB68AMTTX2R4MYXDTMB5K": {
+  "cause": "omitted_by_bank",
+  "payment_id": "pay_01MB0FB68AMTTX2R4MYXDTMB5K",
+  "amount": null
+ },
+ "pay_01MB0FAXBQA8WQFB6G3V1AENZN": {
+  "cause": "duplicate_bank_row",
+  "payment_id": "pay_01MB0FAXBQA8WQFB6G3V1AENZN",
+  "amount": null
+ },
+ "pay_01MB0FAVFXF9CPM3DAR02RMN05": {
+  "cause": "duplicate_bank_row",
+  "payment_id": "pay_01MB0FAVFXF9CPM3DAR02RMN05",
+  "amount": null
+ },
+ "pay_01MB0FAW34D7NHNAY499WZWCET": {
+  "cause": "duplicate_bank_row",
+  "payment_id": "pay_01MB0FAW34D7NHNAY499WZWCET",
+  "amount": null
+ },
+ "pay_01MB0FAXNVKZ2DTXAMBE3N1ECF": {
+  "cause": "duplicate_bank_row",
+  "payment_id": "pay_01MB0FAXNVKZ2DTXAMBE3N1ECF",
+  "amount": null
+ },
+ "pay_01MB0FB5K6RCYFWJH07BV0A3P9": {
+  "cause": "duplicate_bank_row",
+  "payment_id": "pay_01MB0FB5K6RCYFWJH07BV0A3P9",
+  "amount": null
+ },
+ "pay_01MB0FAYJ7CC78BP4V8YVXE5AJ": {
+  "cause": "short_settled",
+  "payment_id": "pay_01MB0FAYJ7CC78BP4V8YVXE5AJ",
+  "amount": null
+ },
+ "pay_01MB0FB2BSVAMXEQMDK4DAF7YA": {
+  "cause": "short_settled",
+  "payment_id": "pay_01MB0FB2BSVAMXEQMDK4DAF7YA",
+  "amount": null
+ },
+ "pay_01MB0FB6D96CHR3GRZPD949MEB": {
+  "cause": "short_settled",
+  "payment_id": "pay_01MB0FB6D96CHR3GRZPD949MEB",
+  "amount": null
+ },
+ "pay_01MB0FB0J6M39JT0GK48XBM6E4": {
+  "cause": "short_settled",
+  "payment_id": "pay_01MB0FB0J6M39JT0GK48XBM6E4",
+  "amount": null
+ },
+ "pay_01MB0FATFJP30Z3247QXBVCYD6": {
+  "cause": "short_settled",
+  "payment_id": "pay_01MB0FATFJP30Z3247QXBVCYD6",
+  "amount": null
+ },
+ "pay_01MB0FAXWCKTN6185RJW9P5BF5": {
+  "cause": "bank_refund",
+  "payment_id": "pay_01MB0FAXWCKTN6185RJW9P5BF5",
+  "amount": 42300
+ },
+ "pay_01MB0FAXP8TFKZ6DHKY6MVW5WW": {
+  "cause": "bank_refund",
+  "payment_id": "pay_01MB0FAXP8TFKZ6DHKY6MVW5WW",
+  "amount": 30200
+ },
+ "pay_01MB0FAWFBKWW50B9KWM85QXKK": {
+  "cause": "bank_refund",
+  "payment_id": "pay_01MB0FAWFBKWW50B9KWM85QXKK",
+  "amount": 17600
+ },
+ "pay_01MB0FAVXKTK9HJCV46KW46JYD": {
+  "cause": "bank_refund",
+  "payment_id": "pay_01MB0FAVXKTK9HJCV46KW46JYD",
+  "amount": 100300
+ },
+ "pay_01MB0FB2CB7PD7PFS1JE40452C": {
+  "cause": "bank_refund",
+  "payment_id": "pay_01MB0FB2CB7PD7PFS1JE40452C",
+  "amount": 41700
+ },
+ "pay_01MB0FB181HH0YZTYN599037VT": {
+  "cause": "bank_refund",
+  "payment_id": "pay_01MB0FB181HH0YZTYN599037VT",
+  "amount": 33600
+ },
+ "pay_01MB0FAYVA930ZF76N8109779J": {
+  "cause": "bank_refund",
+  "payment_id": "pay_01MB0FAYVA930ZF76N8109779J",
+  "amount": 59300
+ },
+ "pay_01MB0FAWMVEAW67CE52EF51HYH": {
+  "cause": "bank_refund_error",
+  "payment_id": "pay_01MB0FAWMVEAW67CE52EF51HYH",
+  "amount": null
+ },
+ "pay_01MB0FB1JW7TGGGMAH92PPCZ6B": {
+  "cause": "bank_refund_error",
+  "payment_id": "pay_01MB0FB1JW7TGGGMAH92PPCZ6B",
+  "amount": null
+ },
+ "pay_01MB0FAZDRBVGAM4PHCJB3P8YS": {
+  "cause": "bank_refund_error",
+  "payment_id": "pay_01MB0FAZDRBVGAM4PHCJB3P8YS",
+  "amount": null
+ },
+ "pay_01MB0FATZYWH9CBR0G9YZF2DDG": {
+  "cause": "bank_refund_error",
+  "payment_id": "pay_01MB0FATZYWH9CBR0G9YZF2DDG",
+  "amount": null
+ },
+ "pay_01MB0FB49FHZ9PAR6KG3ABW4NM": {
+  "cause": "bank_refund_error",
+  "payment_id": "pay_01MB0FB49FHZ9PAR6KG3ABW4NM",
+  "amount": null
+ },
+ "pay_01MB0FAYYWJ7D5J25GDTCB7P3Q": {
+  "cause": "not_our_payment",
+  "payment_id": null,
+  "amount": null
+ },
+ "pay_01MB0FAX5PWZE979A6GN7ZKQQ2": {
+  "cause": "not_our_payment",
+  "payment_id": null,
+  "amount": null
+ },
+ "pay_01MB0FAZF78C84PNGAGG7XBJ4J": {
+  "cause": "not_our_payment",
+  "payment_id": null,
+  "amount": null
+ },
+ "pay_01MB0FAW60WYSPFH1CDB9MFQRW": {
+  "cause": "garbled_reference",
+  "payment_id": "pay_01MB0FAW60WYSPFH1CDB9MFQRW",
+  "amount": null
+ },
+ "pay_01MBLFAW60WY": {
+  "cause": "garbled_reference",
+  "payment_id": "pay_01MB0FAW60WYSPFH1CDB9MFQRW",
+  "amount": null
+ },
+ "pay_01MB0FB45DQ0F045X2ZB5S7DGN": {
+  "cause": "garbled_reference",
+  "payment_id": "pay_01MB0FB45DQ0F045X2ZB5S7DGN",
+  "amount": null
+ },
+ "pay_01MB0FB45DL0F0": {
+  "cause": "garbled_reference",
+  "payment_id": "pay_01MB0FB45DQ0F045X2ZB5S7DGN",
+  "amount": null
+ },
+ "pay_01MB0FB2SYMAF99D953ZQ9M84F": {
+  "cause": "garbled_reference",
+  "payment_id": "pay_01MB0FB2SYMAF99D953ZQ9M84F",
+  "amount": null
+ },
+ "pay_01MB0FB2SYMAL": {
+  "cause": "garbled_reference",
+  "payment_id": "pay_01MB0FB2SYMAF99D953ZQ9M84F",
+  "amount": null
+ },
+ "pay_01MB0FB0S7J1SGJZGMM7TTWRT6": {
+  "cause": "garbled_reference",
+  "payment_id": "pay_01MB0FB0S7J1SGJZGMM7TTWRT6",
+  "amount": null
+ },
+ "pay_01MBLFB0S7J1": {
+  "cause": "garbled_reference",
+  "payment_id": "pay_01MB0FB0S7J1SGJZGMM7TTWRT6",
+  "amount": null
+ },
+ "pay_01MB0FB0C5VHM1BR2NGYWWRS4W": {
+  "cause": "garbled_reference",
+  "payment_id": "pay_01MB0FB0C5VHM1BR2NGYWWRS4W",
+  "amount": null
+ },
+ "pay_01MB0FO0C5VHM": {
+  "cause": "garbled_reference",
+  "payment_id": "pay_01MB0FB0C5VHM1BR2NGYWWRS4W",
+  "amount": null
+ },
+ "pay_01MB0FAX8Z9WR8CM2VMN4M12XA": {
+  "cause": "unexplained",
+  "payment_id": "pay_01MB0FAX8Z9WR8CM2VMN4M12XA",
+  "amount": null
+ },
+ "pay_01MB0FB4FFWASN0F45HBXG9NE7": {
+  "cause": "unexplained",
+  "payment_id": "pay_01MB0FB4FFWASN0F45HBXG9NE7",
+  "amount": null
+ },
+ "pay_01MB0FAV8738QA7DHT1HDKEBK7": {
+  "cause": "unexplained",
+  "payment_id": "pay_01MB0FAV8738QA7DHT1HDKEBK7",
+  "amount": null
+ },
+ "pay_01MB0FAWG7NX19ET1MA385M2JH": {
+  "cause": "unexplained",
+  "payment_id": "pay_01MB0FAWG7NX19ET1MA385M2JH",
+  "amount": null
+ },
+ "pay_01MB0FAV5WNZSHHPAKSWEAS8BF": {
+  "cause": "unexplained",
+  "payment_id": "pay_01MB0FAV5WNZSHHPAKSWEAS8BF",
+  "amount": null
+ },
+ "pay_01MB0FB5Z0JRH4854WSXP4V35N": {
+  "cause": "unexplained",
+  "payment_id": "pay_01MB0FB5Z0JRH4854WSXP4V35N",
+  "amount": null
+ },
+ "pay_01MB0FB2J0XVNR04BJCGD1KBNX": {
+  "cause": "unexplained",
+  "payment_id": "pay_01MB0FB2J0XVNR04BJCGD1KBNX",
+  "amount": null
+ },
+ "BSL-007": {
+  "cause": "unexplained",
+  "payment_id": null,
+  "amount": null
+ },
+ "BSL-008": {
+  "cause": "unexplained",
+  "payment_id": null,
+  "amount": null
+ },
+ "BSL-009": {
+  "cause": "chargeback",
+  "payment_id": "pay_01MB0FATFFD8KNTD305ECKE4G1",
+  "amount": 95399
+ },
+ "BSL-010": {
+  "cause": "unexplained",
+  "payment_id": null,
+  "amount": null
+ },
+ "BSL-011": {
+  "cause": "chargeback",
+  "payment_id": "pay_01MB0FAZ78Z2AK7SWV5KREQYQW",
+  "amount": 76800
+ },
+ "BSL-012": {
+  "cause": "chargeback",
+  "payment_id": "pay_01MB0FB22HSTV5PB438G2CQH43",
+  "amount": 129550
+ },
+ "BSL-013": {
+  "cause": "chargeback",
+  "payment_id": "pay_01MB0FB4FB7PHK542GPB2JS84X",
+  "amount": 55850
+ },
+ "BSL-014": {
+  "cause": "chargeback",
+  "payment_id": "pay_01MB0FB0GDMG83XGE11TJ94T0P",
+  "amount": 48299
+ },
+ "BSL-015": {
+  "cause": "chargeback",
+  "payment_id": "pay_01MB0FAZQEANQ00DNHF0P3TSY2",
+  "amount": 86850
+ },
+ "BSL-016": {
+  "cause": "unexplained",
+  "payment_id": null,
+  "amount": null
+ },
+ "BSL-017": {
+  "cause": "chargeback",
+  "payment_id": "pay_01MB0FB46WCDY5BTKGDYZW4J2P",
+  "amount": 100199
+ },
+ "BSL-018": {
+  "cause": "chargeback",
+  "payment_id": "pay_01MB0FB3KHJ463MQG8XCB6DRDB",
+  "amount": 327999
+ },
+ "BSL-019": {
+  "cause": "chargeback",
+  "payment_id": "pay_01MB0FB51YESMJVPC0QWG05YX5",
+  "amount": 150800
+ }
+}

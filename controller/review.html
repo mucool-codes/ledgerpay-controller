@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ledgerpay Controller</title>
+<style>
+:root{--bg:#f4f5f1;--panel:#fff;--ink:#1c2420;--soft:#5b665f;--line:#d8dcd4;--accent:#0b5d4b;--on:#fff;--warn:#8a4b00;--bad:#9c2a22;--pick:#e3ede8}
+@media(prefers-color-scheme:dark){:root{--bg:#141916;--panel:#1c2320;--ink:#e8ece8;--soft:#a3afa8;--line:#36403a;--accent:#6fcab0;--on:#0d1a15;--warn:#e6ae62;--bad:#f0938a;--pick:#253a33}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Segoe UI",system-ui,sans-serif}
+header{padding:20px 28px;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 32px;align-items:baseline}
+h1{font-size:19px;margin:0}h2{font-size:21px;line-height:1.3;margin:0 0 4px;text-wrap:balance}h3{font-size:14px;margin:26px 0 6px;color:var(--soft);font-weight:600}
+header p{margin:0;color:var(--soft)}header b{color:var(--ink);font-variant-numeric:tabular-nums}
+main{display:grid;grid-template-columns:370px 1fr;height:calc(100vh - 71px)}
+nav{overflow:auto;border-right:1px solid var(--line);padding:8px 12px 24px}
+nav h3{margin:18px 8px 6px}
+nav button{display:grid;grid-template-columns:1fr auto;gap:0 12px;width:100%;text-align:left;border:0;background:none;color:inherit;font:inherit;padding:9px 10px;border-radius:6px;cursor:pointer}
+nav button:hover{background:var(--panel)}nav button[aria-current=true]{background:var(--pick)}
+nav small{color:var(--soft);grid-column:1/-1}
+.num{font-variant-numeric:tabular-nums;text-align:right}
+.id{font-family:ui-monospace,Consolas,monospace;font-size:13px;overflow-wrap:anywhere}
+section{overflow:auto;padding:28px 36px 60px}section>*{max-width:720px}
+.soft{color:var(--soft)}.warn{color:var(--warn)}.bad{color:var(--bad)}
+.mail{border:1px solid var(--line);background:var(--panel);border-radius:6px;padding:12px 16px;margin:0 0 10px}
+.mail p{margin:2px 0 0}
+table{border-collapse:collapse;width:100%;background:var(--panel)}th,td{padding:8px 12px;border:1px solid var(--line);text-align:left}th{font-weight:600;color:var(--soft)}td.num,th.num{text-align:right}
+form{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin-top:18px}
+label{display:grid;gap:4px;color:var(--soft)}
+input{font:inherit;padding:9px 11px;border:1px solid var(--soft);border-radius:6px;background:var(--panel);color:var(--ink);width:210px}
+form button{font:inherit;font-weight:600;padding:10px 18px;border-radius:6px;border:1px solid var(--accent);cursor:pointer;background:none;color:var(--accent)}
+form button.main{background:var(--accent);color:var(--on)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+ol{padding-left:22px;margin:0}ol li{margin-bottom:6px}
+@media(max-width:800px){main{display:block;height:auto}nav{border-right:0;border-bottom:1px solid var(--line);max-height:45vh}section{padding:22px 18px}header{padding:16px 18px}}
+</style>
+<header><h1>Ledgerpay Controller</h1><p id="sum">Loading</p></header>
+<main><nav id="list" aria-label="Exceptions"></nav><section id="case" aria-live="polite"></section></main>
+<script>
+const $=(tag,props={},...kids)=>{const e=Object.assign(document.createElement(tag),props);e.append(...kids);return e};
+const rs=p=>"₹"+(p/100).toLocaleString("en-IN",{minimumFractionDigits:2});
+const words=s=>{s=s.replaceAll("_"," ");return s[0].toUpperCase()+s.slice(1)};
+const next={wait:"Wait for the bank's next file",query_bank:"Raise a query with the bank",link_reference:"Link the bank's row to our payment",escalate:"A person must look into this",post_refund:"Record the refund in the ledger",post_chargeback:"Record the chargeback in the ledger"};
+const accounts={merchant_payable:"Owed to the merchant",gateway_fee_revenue:"Our fee income",refunds_payable:"Refunds owed to customers",customer_funds_receivable:"Owed to us by the bank"};
+let data,current;
+async function api(path,opt){const r=await fetch(path,opt);const b=await r.json();if(!r.ok)throw Error(b.detail||"Request failed");return b}
+async function load(){
+  data=await api("/api/day");
+  const f=data.findings,wait=f.filter(x=>x.status==="waiting"),open=f.filter(x=>x.cause==="unexplained"),rest=f.filter(x=>x.status!=="waiting"&&x.cause!=="unexplained");
+  const sum=document.getElementById("sum");sum.replaceChildren($("b",{textContent:data.matched})," of ",$("b",{textContent:data.payments})," payments matched by code. ",$("b",{textContent:f.length})," exceptions, ",$("b",{textContent:wait.length})," waiting for approval. ",$("b",{textContent:data.audit_rows})," audit rows verified.");
+  const nav=document.getElementById("list");nav.replaceChildren();
+  for(const [title,items] of [["Waiting for approval",wait],["Needs a person",open],["Explained or decided",rest]]){
+    if(!items.length)continue;nav.append($("h3",{textContent:`${title} (${items.length})`}));
+    for(const x of items){const b=$("button",{type:"button"},$("span",{textContent:words(x.cause)}),$("span",{className:"num",textContent:x.amount?rs(x.amount):""}),$("small",{className:"id",textContent:x.case_id+(["approved","rejected"].includes(x.status)?" · "+x.status:"")}));
+      b.onclick=()=>show(x.case_id);b.dataset.id=x.case_id;nav.append(b)}
+  }
+  await show(current&&f.some(x=>x.case_id===current)?current:(wait[0]||f[0]).case_id);
+}
+async function show(id){
+  current=id;for(const b of document.querySelectorAll("nav button"))b.setAttribute("aria-current",b.dataset.id===id);
+  const x=data.findings.find(f=>f.case_id===id),more=await api("/api/cases/"+encodeURIComponent(id));
+  if(current!==id)return;
+  const box=document.getElementById("case");
+  box.replaceChildren($("h2",{textContent:words(x.cause)}),$("p",{className:"soft",style:"margin-top:0",textContent:x.meaning[0].toUpperCase()+x.meaning.slice(1)+"."}),
+    $("h3",{textContent:"What does not match (amounts in paise)"}),...x.problem.map(t=>$("div",{textContent:t})),
+    $("h3",{textContent:"Next step"}),$("div",{textContent:next[x.action]}),
+    $("h3",{textContent:x.source==="agent"?"Why, according to the AI agent":"Why, according to fixed rules"}),$("div",{textContent:x.reasoning||"The records prove it."}));
+  if(x.payment_id)box.append($("p",{className:"id soft",textContent:"Payment "+x.payment_id}));
+  if(x.blocked)box.append($("p",{className:"bad",textContent:`Safety check refused "${words(x.proposed_cause)}": ${x.blocked}.`}));
+  if(more.mail.length)box.append($("h3",{textContent:"Mail it relied on"}),...more.mail.map(m=>$("div",{className:"mail"},$("strong",{textContent:m.subject}),$("p",{textContent:m.body}),$("small",{className:"id soft",textContent:m.id}))));
+  if(x.legs.length){
+    const t=$("table",{},$("tr",{},$("th",{textContent:"Account"}),$("th",{className:"num",textContent:"Debit"}),$("th",{className:"num",textContent:"Credit"})));
+    for(const l of x.legs)t.append($("tr",{},$("td",{textContent:accounts[l.account]}),$("td",{className:"num",textContent:l.direction==="debit"?rs(l.amount):""}),$("td",{className:"num",textContent:l.direction==="credit"?rs(l.amount):""})));
+    box.append($("h3",{textContent:"Proposed correction"}),t);
+  }
+  if(x.status==="waiting"){
+    const who=$("input",{required:true,autocomplete:"off",value:sessionStorage.who||""}),msg=$("p",{className:"bad",role:"alert"});
+    const form=$("form",{},$("label",{},"Your name",who),$("button",{className:"main",textContent:x.second_approval&&!x.first_approver?"Give first approval":"Approve correction"}),$("button",{value:"no",textContent:"Reject"}));
+    form.onsubmit=async e=>{e.preventDefault();sessionStorage.who=who.value;try{await api(`/api/cases/${encodeURIComponent(id)}/decision`,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({person:who.value,approve:e.submitter?.value!=="no"})});await load()}catch(err){msg.textContent=err.message}};
+    if(x.second_approval)box.append($("p",{className:"warn",textContent:x.first_approver?`First approval by ${x.first_approver}. A different person must give the second.`:"₹10,000 or more: two people must approve."}));
+    box.append(form,msg);
+  }
+  box.append($("h3",{textContent:"Audit trail"}),$("ol",{},...more.trail.map(t=>$("li",{},$("span",{textContent:`${words(t.event)} by ${t.actor}`}),$("div",{className:"id soft",textContent:t.event==="finding"?t.detail.cause:t.event==="step"?(t.detail.error||`${t.detail.tool} ${JSON.stringify(t.detail.args||{})} read ${(t.detail.shown||[]).join(", ")||"nothing"}`):typeof t.detail==="string"?t.detail:t.detail.amount?rs(t.detail.amount):""})))));
+  box.scrollTop=0;
+}
+load().catch(e=>document.getElementById("sum").textContent=e.message);
+</script>
+</html>
