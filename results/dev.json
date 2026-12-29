@@ -1,0 +1,85 @@
+{
+ "day": "dev",
+ "payments": 497,
+ "matched_without_ai": 447,
+ "ledger_problems": 0,
+ "with_agent": {
+  "exceptions": 71,
+  "cause_found_correctly": 60,
+  "cause_wrong": 0,
+  "left_for_a_person": 11,
+  "left_for_a_person_correctly": 11,
+  "corrections_proposed": 16,
+  "corrections_wrong": 0,
+  "refused_by_guard": [
+   {
+    "case": "pay_01MB0FACFNM22SZ5E6YKDHTN0B",
+    "planted": "unexplained",
+    "proposed": "timing_cutoff",
+    "why": "payments captured later than this one are in the bank's file"
+   },
+   {
+    "case": "pay_01MB0FADBGBEYYEPJGRYXW29YR",
+    "planted": "unexplained",
+    "proposed": "timing_cutoff",
+    "why": "payments captured later than this one are in the bank's file"
+   },
+   {
+    "case": "pay_01MB0FAF5Q399XZAA1Z4GMRSWF",
+    "planted": "unexplained",
+    "proposed": "timing_cutoff",
+    "why": "payments captured later than this one are in the bank's file"
+   },
+   {
+    "case": "pay_01MB0FAM4XJXSJGECXF8WZ7TDE",
+    "planted": "unexplained",
+    "proposed": "omitted_by_bank",
+    "why": "no cited mail names this payment"
+   }
+  ],
+  "by_planted_cause": {
+   "bank_refund": "7/7",
+   "bank_refund_error": "5/5",
+   "chargeback": "9/9",
+   "duplicate_bank_row": "5/5",
+   "garbled_reference": "10/10",
+   "not_our_payment": "3/3",
+   "omitted_by_bank": "9/9",
+   "short_settled": "5/5",
+   "timing_cutoff": "7/7",
+   "unexplained": "11/11"
+  },
+  "misses": []
+ },
+ "rules_only": {
+  "exceptions": 71,
+  "cause_found_correctly": 60,
+  "cause_wrong": 0,
+  "left_for_a_person": 11,
+  "left_for_a_person_correctly": 11,
+  "corrections_proposed": 16,
+  "corrections_wrong": 0,
+  "refused_by_guard": [],
+  "by_planted_cause": {
+   "bank_refund": "7/7",
+   "bank_refund_error": "5/5",
+   "chargeback": "9/9",
+   "duplicate_bank_row": "5/5",
+   "garbled_reference": "10/10",
+   "not_our_payment": "3/3",
+   "omitted_by_bank": "9/9",
+   "short_settled": "5/5",
+   "timing_cutoff": "7/7",
+   "unexplained": "11/11"
+  },
+  "misses": []
+ },
+ "model": {
+  "name": "gemini-3.5-flash-lite",
+  "replayed": true,
+  "calls": 101,
+  "input_tokens": 173547,
+  "output_tokens": 7734,
+  "seconds": 0.1
+ }
+}

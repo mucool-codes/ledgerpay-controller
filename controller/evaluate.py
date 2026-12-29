@@ -50,7 +50,16 @@ def score(found: list[Finding], answers: dict[str, dict[str, Any]]) -> dict[str,
         "left_for_a_person_correctly": open_rightly,
         "corrections_proposed": posted,
         "corrections_wrong": posted_wrong,
-        "refused_by_guard": sum(1 for f in found if f.blocked),
+        "refused_by_guard": [
+            {
+                "case": f.case_id,
+                "planted": answers[f.case_id]["cause"],
+                "proposed": f.proposed_cause,
+                "why": f.blocked,
+            }
+            for f in found
+            if f.blocked
+        ],
         "by_planted_cause": {k: f"{a}/{b}" for k, (a, b) in sorted(by_cause.items())},
         "misses": misses,
     }
