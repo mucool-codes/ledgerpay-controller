@@ -1,0 +1,362 @@
+{
+ "day": "test",
+ "payments": 497,
+ "matched_without_ai": 447,
+ "ledger_problems": 0,
+ "with_agent": {
+  "exceptions": 71,
+  "cause_found_correctly": 60,
+  "cause_wrong": 0,
+  "left_for_a_person": 11,
+  "left_for_a_person_correctly": 11,
+  "corrections_proposed": 16,
+  "corrections_wrong": 0,
+  "refused_by_guard": [
+   {
+    "case": "pay_01MB0FAV8738QA7DHT1HDKEBK7",
+    "planted": "unexplained",
+    "proposed": "timing_cutoff",
+    "why": "payments captured later than this one are in the bank's file"
+   },
+   {
+    "case": "pay_01MB0FAX8Z9WR8CM2VMN4M12XA",
+    "planted": "unexplained",
+    "proposed": "timing_cutoff",
+    "why": "payments captured later than this one are in the bank's file"
+   }
+  ],
+  "by_planted_cause": {
+   "bank_refund": "7/7",
+   "bank_refund_error": "5/5",
+   "chargeback": "9/9",
+   "duplicate_bank_row": "5/5",
+   "garbled_reference": "10/10",
+   "not_our_payment": "3/3",
+   "omitted_by_bank": "9/9",
+   "short_settled": "5/5",
+   "timing_cutoff": "7/7",
+   "unexplained": "11/11"
+  },
+  "misses": []
+ },
+ "rules_only": {
+  "exceptions": 71,
+  "cause_found_correctly": 29,
+  "cause_wrong": 1,
+  "left_for_a_person": 41,
+  "left_for_a_person_correctly": 10,
+  "corrections_proposed": 2,
+  "corrections_wrong": 0,
+  "refused_by_guard": [],
+  "by_planted_cause": {
+   "bank_refund": "0/7",
+   "bank_refund_error": "0/5",
+   "chargeback": "2/9",
+   "duplicate_bank_row": "5/5",
+   "garbled_reference": "10/10",
+   "not_our_payment": "0/3",
+   "omitted_by_bank": "0/9",
+   "short_settled": "5/5",
+   "timing_cutoff": "7/7",
+   "unexplained": "10/11"
+  },
+  "misses": [
+   {
+    "case": "BSL-009",
+    "planted": "chargeback",
+    "found": "unexplained",
+    "source": "rules",
+    "proposed": null,
+    "blocked": null,
+    "reasoning": ""
+   },
+   {
+    "case": "BSL-011",
+    "planted": "chargeback",
+    "found": "unexplained",
+    "source": "rules",
+    "proposed": null,
+    "blocked": null,
+    "reasoning": ""
+   },
+   {
+    "case": "BSL-013",
+    "planted": "chargeback",
+    "found": "unexplained",
+    "source": "rules",
+    "proposed": null,
+    "blocked": null,
+    "reasoning": ""
+   },
+   {
+    "case": "BSL-014",
+    "planted": "chargeback",
+    "found": "unexplained",
+    "source": "rules",
+    "proposed": null,
+    "blocked": null,
+    "reasoning": ""
+   },
+   {
+    "case": "BSL-015",
+    "planted": "chargeback",
+    "found": "unexplained",
+    "source": "rules",
+    "proposed": null,
+    "blocked": null,
+    "reasoning": ""
+   },
+   {
+    "case": "BSL-017",
+    "planted": "chargeback",
+    "found": "unexplained",
+    "source": "rules",
+    "proposed": null,
+    "blocked": null,
+    "reasoning": ""
+   },
+   {
+    "case": "BSL-018",
+    "planted": "chargeback",
+    "found": "unexplained",
+    "source": "rules",
+    "proposed": null,
+    "blocked": null,
+    "reasoning": ""
+   },
+   {
+    "case": "pay_01MB0FAT8QHTPRT4KE3G7CTACH",
+    "planted": "omitted_by_bank",
+    "found": "unexplained",
+    "source": "rules",
+    "proposed": null,
+    "blocked": null,
+    "reasoning": ""
+   },
+   {
+    "case": "pay_01MB0FATZYWH9CBR0G9YZF2DDG",
+    "planted": "bank_refund_error",
+    "found": "unexplained",
+    "source": "rules",
+    "proposed": null,
+    "blocked": null,
+    "reasoning": ""
+   },
+   {
+    "case": "pay_01MB0FAVXKTK9HJCV46KW46JYD",
+    "planted": "bank_refund",
+    "found": "unexplained",
+    "source": "rules",
+    "proposed": null,
+    "blocked": null,
+    "reasoning": ""
+   },
+   {
+    "case": "pay_01MB0FAWFBKWW50B9KWM85QXKK",
+    "planted": "bank_refund",
+    "found": "unexplained",
+    "source": "rules",
+    "proposed": null,
+    "blocked": null,
+    "reasoning": ""
+   },
+   {
+    "case": "pay_01MB0FAWMVEAW67CE52EF51HYH",
+    "planted": "bank_refund_error",
+    "found": "unexplained",
+    "source": "rules",
+    "proposed": null,
+    "blocked": null,
+    "reasoning": ""
+   },
+   {
+    "case": "pay_01MB0FAX5PWZE979A6GN7ZKQQ2",
+    "planted": "not_our_payment",
+    "found": "unexplained",
+    "source": "rules",
+    "proposed": null,
+    "blocked": null,
+    "reasoning": ""
+   },
+   {
+    "case": "pay_01MB0FAXG7D7KEB0ZBYD6ECRDR",
+    "planted": "omitted_by_bank",
+    "found": "unexplained",
+    "source": "rules",
+    "proposed": null,
+    "blocked": null,
+    "reasoning": ""
+   },
+   {
+    "case": "pay_01MB0FAXP8TFKZ6DHKY6MVW5WW",
+    "planted": "bank_refund",
+    "found": "unexplained",
+    "source": "rules",
+    "proposed": null,
+    "blocked": null,
+    "reasoning": ""
+   },
+   {
+    "case": "pay_01MB0FAXWCKTN6185RJW9P5BF5",
+    "planted": "bank_refund",
+    "found": "unexplained",
+    "source": "rules",
+    "proposed": null,
+    "blocked": null,
+    "reasoning": ""
+   },
+   {
+    "case": "pay_01MB0FAY67SS7Q2P2XB1RXSQFN",
+    "planted": "omitted_by_bank",
+    "found": "unexplained",
+    "source": "rules",
+    "proposed": null,
+    "blocked": null,
+    "reasoning": ""
+   },
+   {
+    "case": "pay_01MB0FAYVA930ZF76N8109779J",
+    "planted": "bank_refund",
+    "found": "unexplained",
+    "source": "rules",
+    "proposed": null,
+    "blocked": null,
+    "reasoning": ""
+   },
+   {
+    "case": "pay_01MB0FAYYWJ7D5J25GDTCB7P3Q",
+    "planted": "not_our_payment",
+    "found": "unexplained",
+    "source": "rules",
+    "proposed": null,
+    "blocked": null,
+    "reasoning": ""
+   },
+   {
+    "case": "pay_01MB0FAZCSJQDEH07CNZ0GS3WG",
+    "planted": "omitted_by_bank",
+    "found": "unexplained",
+    "source": "rules",
+    "proposed": null,
+    "blocked": null,
+    "reasoning": ""
+   },
+   {
+    "case": "pay_01MB0FAZDRBVGAM4PHCJB3P8YS",
+    "planted": "bank_refund_error",
+    "found": "unexplained",
+    "source": "rules",
+    "proposed": null,
+    "blocked": null,
+    "reasoning": ""
+   },
+   {
+    "case": "pay_01MB0FAZF78C84PNGAGG7XBJ4J",
+    "planted": "not_our_payment",
+    "found": "unexplained",
+    "source": "rules",
+    "proposed": null,
+    "blocked": null,
+    "reasoning": ""
+   },
+   {
+    "case": "pay_01MB0FB10BB3NDGDMARX774PF2",
+    "planted": "omitted_by_bank",
+    "found": "unexplained",
+    "source": "rules",
+    "proposed": null,
+    "blocked": null,
+    "reasoning": ""
+   },
+   {
+    "case": "pay_01MB0FB181HH0YZTYN599037VT",
+    "planted": "bank_refund",
+    "found": "unexplained",
+    "source": "rules",
+    "proposed": null,
+    "blocked": null,
+    "reasoning": ""
+   },
+   {
+    "case": "pay_01MB0FB1JW7TGGGMAH92PPCZ6B",
+    "planted": "bank_refund_error",
+    "found": "unexplained",
+    "source": "rules",
+    "proposed": null,
+    "blocked": null,
+    "reasoning": ""
+   },
+   {
+    "case": "pay_01MB0FB1R6JSTVK7JN8FV3GYK3",
+    "planted": "omitted_by_bank",
+    "found": "unexplained",
+    "source": "rules",
+    "proposed": null,
+    "blocked": null,
+    "reasoning": ""
+   },
+   {
+    "case": "pay_01MB0FB2569ZCF7ES3MT0SG59J",
+    "planted": "omitted_by_bank",
+    "found": "unexplained",
+    "source": "rules",
+    "proposed": null,
+    "blocked": null,
+    "reasoning": ""
+   },
+   {
+    "case": "pay_01MB0FB2CB7PD7PFS1JE40452C",
+    "planted": "bank_refund",
+    "found": "unexplained",
+    "source": "rules",
+    "proposed": null,
+    "blocked": null,
+    "reasoning": ""
+   },
+   {
+    "case": "pay_01MB0FB3G0FWGQFWNXCA728E0J",
+    "planted": "omitted_by_bank",
+    "found": "unexplained",
+    "source": "rules",
+    "proposed": null,
+    "blocked": null,
+    "reasoning": ""
+   },
+   {
+    "case": "pay_01MB0FB49FHZ9PAR6KG3ABW4NM",
+    "planted": "bank_refund_error",
+    "found": "unexplained",
+    "source": "rules",
+    "proposed": null,
+    "blocked": null,
+    "reasoning": ""
+   },
+   {
+    "case": "pay_01MB0FB5Z0JRH4854WSXP4V35N",
+    "planted": "unexplained",
+    "found": "omitted_by_bank",
+    "source": "rules",
+    "proposed": null,
+    "blocked": null,
+    "reasoning": ""
+   },
+   {
+    "case": "pay_01MB0FB68AMTTX2R4MYXDTMB5K",
+    "planted": "omitted_by_bank",
+    "found": "unexplained",
+    "source": "rules",
+    "proposed": null,
+    "blocked": null,
+    "reasoning": ""
+   }
+  ]
+ },
+ "model": {
+  "name": "gemini-3.5-flash-lite",
+  "replayed": false,
+  "calls": 102,
+  "input_tokens": 175790,
+  "output_tokens": 7737,
+  "seconds": 511.2
+ }
+}
